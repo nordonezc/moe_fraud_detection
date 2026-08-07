@@ -13,3 +13,6 @@ venv/
 .env
 # Large raw probability captures (regenerate from the sweep notebooks)
 *.npz
+
+# CatBoost training scratch
+catboost_info/
