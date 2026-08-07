@@ -11,5 +11,4 @@ dist/
 .venv/
 venv/
 .env
-# Large raw probability captures (regenerate from the sweep notebooks)
 *.npz
